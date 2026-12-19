@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+h1 {
+    color: #333333;
+}
+
+h2 {
+    color: darkblue;
+}
+
+header p {
+    color: darkgreen;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+input {
+    width: 100px;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: default;
+}
